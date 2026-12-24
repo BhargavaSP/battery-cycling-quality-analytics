@@ -1,0 +1,4 @@
+Analysis,Test,Statistic,p-value,Shapiro min-p,Levene p,Normal?,EqualVar?,Verdict
+Baseline capacity by cell,One-way ANOVA (F),108.6206,2.115e-21,0.1465,0.0,True,False,REJECT H0 — groups differ
+Fade rate by cell,Kruskal-Wallis (H),79.7217,3.522e-17,0.0,0.0,False,False,REJECT H0 — groups differ
+Fit residuals by cell,Kruskal-Wallis (H),0.7552,8.601e-01,0.0,0.0,False,False,Fail to reject H0 — no diff

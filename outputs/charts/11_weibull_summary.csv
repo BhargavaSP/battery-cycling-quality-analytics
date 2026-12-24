@@ -1,0 +1,7 @@
+Parameter,Value,Interpretation
+Shape (β),3.1535,Wear-out
+Scale (η),343.8 cycles,Characteristic life — 63.2 % of cells fail by this cycle
+MTTF,307.7 cycles,Mean time to failure (expected average life)
+B10 Life,168.4 cycles,10 % of cells expected to fail by this cycle
+B50 (Median) Life,306.1 cycles,50 % of cells fail by this cycle
+Failures / Suspensions,4 / 0,Out of 4 cells observed

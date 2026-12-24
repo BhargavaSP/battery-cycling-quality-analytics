@@ -1,0 +1,6 @@
+ID,Trigger,Containment,Root Cause Path,Escalation
+R-01,Capacity point beyond ±3σ OR WE Rule violation on X̄-R,Quarantine suspect cell; stop its cycling loop,"Fishbone 6M (NB07): check Machine (cycler drift), Material (cell lot), Method (profile), Env (temp)",Quality Lead → Battery Design
+R-02,Rolling fade rate > 2× baseline over 20 cycles,Log event; freeze DoE parameters at current setpoint,ANOVA (NB08) — cell-to-cell differences; DoE (NB09) — temp/voltage setpoint review,Process Engineer → Test Lead
+R-03,End-of-discharge V < 2.5 V OR voltage dip > 50 mV vs prior cycle,Abort active discharge; discharge cell to safe state via BMS,Impedance scan (EIS) + visual teardown; check for internal short / electrolyte dry-out,Safety Lead → Battery Engineer
+R-04,Projected RUL below Weibull B10 (150 cycles),Flag cohort; hold shipment of parallel lot,"Review DoE main effects (temp, cutoff V); Pareto top-3 fade contributors (NB07)",Reliability Engineer → Quality Manager
+R-05,Monthly MSA MAPE > 1.0 % OR Bland-Altman bias drift > 0.01 Ah,Freeze all SPC conclusions; mark cycles as suspect-data,Current-sensor calibration check; verify integration method; re-run Type-1 gauge study,Metrology → Quality Lead
