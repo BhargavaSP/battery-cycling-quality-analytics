@@ -3,6 +3,7 @@
 A DMAIC Six Sigma pipeline for battery cycling data — validated on NASA PCoE lithium-ion cycling, with methodology designed to transfer to long-duration iron-air storage quality control.
 
 **Author:** Bhargava Sriram P · BITS Pilani Hyderabad (ME, Aug 2027) · Six Sigma Yellow Belt
+
 **Target roles:** Quality Engineer I & Battery Engineer I, battery manufacturing
 
 ---
@@ -36,9 +37,15 @@ A DMAIC Six Sigma pipeline for battery cycling data — validated on NASA PCoE l
 Takes raw cell-cycling data from the [NASA PCoE Battery Prognostics Dataset](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) and runs it through a Six Sigma Quality Engineering pipeline:
 
 Define: DMAIC Project Charter, Critical-to-Quality (CTQ) Tree, SIPOC diagram.
+
 Measure: Parse NASA's nested MATLAB struct into tidy long-format Parquet. Visualize discharge voltage curves across cell life. Compute per-cycle capacity two ways (NASA-reported vs. first-principles trapezoidal integration) and validate agreement to under 1% via Measurement System Analysis (Type-1 Gauge Study + Bland-Altman).
+
 Analyze: Fit linear and exponential degradation models per cell; predict Remaining Useful Life. Build Statistical Process Control charts (I-MR individuals and X-bar/R subgroups) with baseline control limits from early-life cycles and all 4 Western Electric rules. Run Pareto on cycle-decile fade contribution, 6M Fishbone diagram as 8D-style root-cause analysis, and one-way ANOVA (Shapiro-Wilk, Levene, Tukey HSD) on cell-to-cell fade-rate differences.
+
 Improve: 2² factorial Design of Experiments on temperature × cutoff voltage, with main-effects, interaction plot, and effects table.
+
 Control: Process Capability study (Cp, Cpk, Ppk), Weibull reliability modeling (β = 3.15, η = 343.8 cycles; derives MTTF, B10, B50), and an AIAG-style Control Plan with a 5-row Reaction Plan matrix covering trigger → containment → root-cause path → escalation owner.
+
+
 
 Status: Complete. All five DMAIC phases shipped end-to-end across 13 notebooks and 8 PDF reports on NASA PCoE cells B0005, B0006, B0007, and B0018.
